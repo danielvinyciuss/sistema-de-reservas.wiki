@@ -4,6 +4,17 @@ A motivação para o desenvolvimento deste software surgiu da necessidade de mod
 
 Além de trazer mais eficiência, o sistema foi projetado para ser simples e intuitivo, com foco na experiência do usuário. Dessa forma, espera-se que ele não apenas atenda à necessidade imediata de gerenciamento, mas também sirva como base para futuras melhorias, como integração com equipamentos multimídia ou controle de acessos às salas.
 
+Alunos participantes do projeto:
+
+ARTHUR MARTINS AGUIAR - 12411BSI332  
+DANIEL VINYCIUS PEREIRA PINHEIRO - 12221BSI203  
+EDUARDO LOPES VALÉRIO - 12221BSI256  
+FRANK TARGA - 12221BSI214  
+GISELE LEITE IASBECK - 12321BSI262  
+VITORIA MARTINS - 12321BSI269  
+
+
+
 ---
 
 ## 📚 Índice
