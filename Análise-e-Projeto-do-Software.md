@@ -77,3 +77,15 @@ O mapper é um componente utilizado para realizar a conversão entre tipos de ob
 O grupo buscou aplicar princípios de organização, reuso e baixo acoplamento, garantindo que as partes do sistema fossem independentes e fáceis de compreender. A clareza do código também foi uma preocupação, com nomes de classes e métodos objetivos, o que ajudou a manter o projeto coeso.
 
 # Métricas
+### Relatório gerado por Jdepend:
+
+| Pacote                        | Classes Totais (TC) | Classes Concretas (CC) | Classes Abstratas (AC) | Dependências Recebidas (Ca) | Dependências Geradas (Ce) | Abstração (A) | Instabilidade (I) | Distância da Linha Principal (D) |
+| ----------------------------- | ----------------- | -------------------- | -------------------- | --------------------------- | ----------------------- | ------------- | ----------------- | -------------------------------- |
+| **net.apps.rsapp**            | 1                 | 1                    | 0                    | 0                           | 2                       | 0%            | 100%              | 0%                               |
+| **net.apps.rsapp.controller** | 3                 | 3                    | 0                    | 0                           | 4                       | 0%            | 100%              | 0%                               |
+| **net.apps.rsapp.dto**        | 3                 | 3                    | 0                    | 3                           | 2                       | 0%            | 40%               | 60%                              |
+| **net.apps.rsapp.entity**     | 3                 | 3                    | 0                    | 3                           | 4                       | 0%            | 57%               | 43%                              |
+| **net.apps.rsapp.gui**        | 15                | 15                   | 0                    | 0                           | 3                       | 0%            | 100%              | 0%                               |
+| **net.apps.rsapp.mapper**     | 3                 | 3                    | 0                    | 3                           | 1                       | 0%            | 75%               | 25%                              |
+| **net.apps.rsapp.repository** | 3                 | 3                    | 0                    | 1                           | 4                       | 0%            | 80%               | 80%                              |
+| **net.apps.rsapp.service**    | 4                 | 4                    | 0                    | 1                           | 8                       | 0%            | 89%               | 64%                              |
