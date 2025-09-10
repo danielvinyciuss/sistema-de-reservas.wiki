@@ -1,0 +1,5 @@
+O desenvolvimento do sistema de reservas permitiu que o grupo aplicasse, na prática, os conhecimentos adquiridos em sala de aula sobre programação, banco de dados e engenharia de software. Foi uma oportunidade de vivenciar as etapas de análise, projeto, implementação e documentação de forma integrada.
+
+Entre as lições aprendidas, destacam-se a importância da divisão de tarefas, da comunicação constante entre os integrantes e da organização do projeto em sprints. Mesmo sem acompanhamento direto da professora durante o processo, o grupo conseguiu se organizar e entregar as funcionalidades principais planejadas.
+
+As principais dificuldades estiveram relacionadas à integração entre backend e banco de dados, além do tempo limitado para execução de todas as etapas. Apesar disso, o resultado final atendeu ao objetivo inicial e forneceu uma solução funcional para o problema de reservas de salas e equipamentos na faculdade.
