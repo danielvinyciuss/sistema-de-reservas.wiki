@@ -32,7 +32,7 @@ Neste componente é definido as interfaces para a comunicação entre o backend 
 ---
 
 ## Serviço
-Neste componente é realizado a lógica do sistema, da mesma forma que cada entidade apresenta um repositório (Conexão) com o banco de dados, cada entidade possui um serviço correspondente que utiliza desta conexão para realizar consultas. O serviço é chamado pelo controle de acordo com o metodo HTTP requisitado.
+Neste componente é realizado a lógica do sistema, da mesma forma que cada entidade apresenta um repositório (Conexão) com o banco de dados, cada entidade possui um serviço correspondente que utiliza desta conexão para realizar consultas. O serviço é chamado pelo controle de acordo com o metodo HTTP requisitado.  
 <img width="241" height="320" alt="Diagrama sem nome drawio (4)" src="https://github.com/user-attachments/assets/c260df3a-4d29-41ec-9724-e5a2378fc4c7" />
 
 
