@@ -1,21 +1,9 @@
-As histórias do projeto foram levantadas a partir das necessidades identificadas durante a análise do problema:
+# Histórias
+Foi definido 8 histórias no total, achamos esta quantia suficiente pois engloba os aspectos príncipais do sistema. As histórias foram definidas como requisitos funcionais e guiaram nosso desenvolvimento durante o projeto.
+1. Como usuário comum quero poder reservar salas ou equipamentos da universidade para uso pessoal por tempo determinado.
+2. Como usuário comum quero poder ver os horários disponiveis e já reservados para a utilização de salas ou equipamentos.
+3. Como administradora e usuária, quero gerenciar a disponibilidade dos recursos e preciso de uma visão geral de todas as reservas.
+4. Como usuário, quero poder cancelar minha reserva com antecedência, para liberar o recurso para outros.
+5. Como administrador, quero visualizar um histórico completo de reservas e cancelamentos, para fins de controle e relatórios.
+7. Como administrador, quero bloquear recursos temporariamente para manutenção ou eventos especiais, para que não sejam reservados nesse período.
 
-Permitir que um usuário cadastre uma reserva de sala;
-
-Listar reservas existentes;
-
-Verificar disponibilidade por data e horário;
-
-Cancelar ou alterar agendamentos.
-
-Além dos requisitos funcionais, o sistema também possui requisitos não funcionais:
-
-Utilização de banco de dados PostgreSQL para persistência confiável;
-
-Arquitetura em camadas com Spring Boot, facilitando manutenção e escalabilidade;
-
-Usabilidade adequada, garantindo que a interface seja clara e objetiva;
-
-Segurança, limitando funcionalidades a usuários autenticados.
-
-Cada história do usuário foi validada em reuniões de review com a professora. Nessas ocasiões, demonstramos o funcionamento do sistema, recebemos feedback e fizemos ajustes quando necessário. Esse processo de validação foi essencial para assegurar que os objetivos do projeto fossem atendidos dentro das expectativas do cliente.
