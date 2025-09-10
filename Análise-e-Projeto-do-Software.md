@@ -47,6 +47,7 @@ Este componente representa a interface de comunicação entre o sistema e a inte
 ## GUI  
 
 Neste componente é construído a interface gráfica e sua conexão ao backend via API. A API faz as requisições HTTP de acordo com o comportamento do usuário e os eventos gerados dentro da interface gráfica. Desenvolvida com "java.swing" apresenta uma aparência simples, porém eficiente.   
+<img width="561" height="370" alt="Diagrama sem nome drawio (1)" src="https://github.com/user-attachments/assets/175d06af-1b8f-4639-9674-361efa2bec12" />
 
 ---
 
