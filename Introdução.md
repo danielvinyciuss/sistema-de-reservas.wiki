@@ -1,3 +1,5 @@
+![Logo do Sistema](https://github.com/danielvinyciuss/sistema-de-reservas/blob/main/logo.png)
+
 O sistema desenvolvido tem como objetivo realizar o gerenciamento de reservas de salas dentro da faculdade. Ele possibilita que alunos, professores e gestores façam solicitações de agendamento de maneira organizada, evitando conflitos de horários e otimizando o uso dos espaços disponíveis. O sistema também mantém registros históricos das reservas, permitindo maior controle e transparência no processo.
 
 A motivação para o desenvolvimento deste software surgiu da necessidade de modernizar o processo de agendamento, que muitas vezes é realizado manualmente ou por meio de planilhas pouco eficientes. Com uma solução informatizada, busca-se aumentar a confiabilidade dos dados, reduzir erros humanos e facilitar tanto a vida dos usuários quanto da administração acadêmica.
